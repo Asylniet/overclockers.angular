@@ -26,13 +26,8 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css",
-              "src/assets/pc_builder_front.css"
-            ],
-            "scripts": [
-              "src/assets/react-app.js"
-            ]
+            "styles": ["src/styles.css"],
+            "scripts": []
           },
           "configurations": {
             "production": {
